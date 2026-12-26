@@ -3,14 +3,14 @@ module github.com/dictybase-docker/crusher
 go 1.26.0
 
 require (
-	github.com/IBM/fp-go/v2 v2.13.5
+	github.com/IBM/fp-go/v2 v2.13.6
 	github.com/gookit/color v1.6.2
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v3 v3.16.2
 )
 
 require (
-	github.com/IBM/fp-go/gen/v2 v2.13.6 // indirect
+	github.com/IBM/fp-go/gen/v2 v2.13.11 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/google/jsonschema-go v0.4.3 // indirect
 	github.com/google/uuid v1.6.0 // indirect
